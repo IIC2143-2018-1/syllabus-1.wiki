@@ -3,3 +3,6 @@
 * [Spotify Engineering Culture - Part 2](https://vimeo.com/94950270)
 * [Software Development Explained With Cars](https://toggl.com/developer-methods-infographic)
 * [Scrum and XP From the Trenches](http://wwwis.win.tue.nl/2R690/doc/ScrumAndXpFromTheTrenchesonline07-31.pdf)
+* [What does the term "full-stack programmer" mean?](https://www.quora.com/What-does-the-term-full-stack-programmer-mean-What-are-the-defining-traits-of-a-full-stack-programmer/answer/Josh-Begleiter-1)
+* [My friend got into MIT](https://www.quora.com/My-friend-got-into-MIT-and-hes-like-really-stupid-Should-I-notify-MIT-admissions-so-they-dont-embarrass-themselves/answer/Reid-Sheftall)
+* [Developer Survey Results 2018](https://insights.stackoverflow.com/survey/2018/)
