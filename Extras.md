@@ -1,3 +1,5 @@
+# Lecturas y videos
+
 * [We fired our top talent. Best decision we ever made.](https://medium.freecodecamp.org/we-fired-our-top-talent-best-decision-we-ever-made-4c0a99728fde)
 * [Spotify Engineering Culture - Part 1](https://vimeo.com/85490944)
 * [Spotify Engineering Culture - Part 2](https://vimeo.com/94950270)
@@ -7,3 +9,12 @@
 * [My friend got into MIT](https://www.quora.com/My-friend-got-into-MIT-and-hes-like-really-stupid-Should-I-notify-MIT-admissions-so-they-dont-embarrass-themselves/answer/Reid-Sheftall)
 * [Developer Survey Results 2018](https://insights.stackoverflow.com/survey/2018/)
 * [Why Open Source](https://opensource.com/life/15/12/why-open-source)
+
+# Herramientas
+
+## Diseño
+
+* [Cacoo](https://cacoo.com/)
+* [draw.io](https://www.draw.io/)
+* [InVision](https://www.invisionapp.com/)
+* [Balsamiq](https://balsamiq.com/)
