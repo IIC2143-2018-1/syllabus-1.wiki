@@ -9,6 +9,7 @@
 * [My friend got into MIT](https://www.quora.com/My-friend-got-into-MIT-and-hes-like-really-stupid-Should-I-notify-MIT-admissions-so-they-dont-embarrass-themselves/answer/Reid-Sheftall)
 * [Developer Survey Results 2018](https://insights.stackoverflow.com/survey/2018/)
 * [Why Open Source](https://opensource.com/life/15/12/why-open-source)
+* [When can we say a web application is RESTful?](https://www.quora.com/When-can-we-say-a-web-application-is-RESTful)
 
 # Herramientas
 
