@@ -10,6 +10,8 @@
 * [Developer Survey Results 2018](https://insights.stackoverflow.com/survey/2018/)
 * [Why Open Source](https://opensource.com/life/15/12/why-open-source)
 * [When can we say a web application is RESTful?](https://www.quora.com/When-can-we-say-a-web-application-is-RESTful)
+* [Refactoring Guru: Design Patterns](https://refactoring.guru/design-patterns)
+* [Data & Object Factory: .NET Design Patterns](http://www.dofactory.com/net/design-patterns)
 
 # Herramientas
 
@@ -19,3 +21,7 @@
 * [draw.io](https://www.draw.io/)
 * [InVision](https://www.invisionapp.com/)
 * [Balsamiq](https://balsamiq.com/)
+
+## Gemas
+
+* [Strong Migrations](https://github.com/ankane/strong_migrations)
