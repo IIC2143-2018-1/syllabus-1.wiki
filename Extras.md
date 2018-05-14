@@ -12,6 +12,8 @@
 * [When can we say a web application is RESTful?](https://www.quora.com/When-can-we-say-a-web-application-is-RESTful)
 * [Refactoring Guru: Design Patterns](https://refactoring.guru/design-patterns)
 * [Data & Object Factory: .NET Design Patterns](http://www.dofactory.com/net/design-patterns)
+* [Programming Principles](https://github.com/iluwatar/programming-principles)
+* [How To Write Unmaintainable Code](https://github.com/Droogans/unmaintainable-code)
 
 # Herramientas
 
