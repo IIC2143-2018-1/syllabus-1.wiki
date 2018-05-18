@@ -14,8 +14,12 @@
 * [Data & Object Factory: .NET Design Patterns](http://www.dofactory.com/net/design-patterns)
 * [Programming Principles](https://github.com/iluwatar/programming-principles)
 * [How To Write Unmaintainable Code](https://github.com/Droogans/unmaintainable-code)
+* [Zen Rails Security Checklist](https://github.com/brunofacca/zen-rails-security-checklist)
+* [Secure Rails](https://github.com/ankane/secure_rails)
 
 # Herramientas
+
+* [Let’s Encrypt](https://letsencrypt.org/)
 
 ## Diseño
 
@@ -27,3 +31,4 @@
 ## Gemas
 
 * [Strong Migrations](https://github.com/ankane/strong_migrations)
+* [Brakeman](https://github.com/presidentbeef/brakeman)
