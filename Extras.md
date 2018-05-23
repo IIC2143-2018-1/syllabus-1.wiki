@@ -16,6 +16,7 @@
 * [How To Write Unmaintainable Code](https://github.com/Droogans/unmaintainable-code)
 * [Zen Rails Security Checklist](https://github.com/brunofacca/zen-rails-security-checklist)
 * [Secure Rails](https://github.com/ankane/secure_rails)
+* [What I Wish I Had Known Before Scaling Uber to 1000 Services](https://www.youtube.com/watch?v=kb-m2fasdDY)
 
 # Herramientas
 
